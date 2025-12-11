@@ -1,0 +1,7 @@
+{
+  "name": "巡小利 (XunXiaoLi)",
+  "description": "A collaborative photo sharing and organization tool for teams. Snap photos, categorize them into folders, and share effortlessly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
